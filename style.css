@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+}
+header {
+    background-color: blue;
+}
+h1 {
+    color: blue;
+    
+    
+}
+footer {
+    background-color: white;
+}
+footer p {
+    background: green;
+}
+nav {
+    margin: 10px;
+    padding: 10px;
+
+}
+nav a {
+    border: 3px solid lightblue;
+    border-radius: 10px;
+    text-decoration: none;
+    background-color: lightblue;
+    color: rgb(14, 8, 8);
+    padding: 5px;
+}
+.pubg {
+    border: 1px solid black;
+    border-radius: 15px navy;
+    padding: 7px;
+}
+
+.petarda {
+  
+}
+.product {
+    background-color: green;
+    padding: 10px;
+}
+.ras {
+    color: green;
+}
+main {
+    font-size: 20px;
+}
+h2 {
+    color: green;
+}
+.wosem {
+    border: 3px solid navy;
+    text-decoration: none;
+    padding: 5px;
+    color: navy;
+}
+
